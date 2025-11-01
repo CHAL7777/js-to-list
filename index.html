@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advanced Todo App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Advanced Todo App</h1>
+
+      <form id="taskForm">
+        <input type="text" id="title" placeholder="Task Title" required />
+        <input type="text" id="desc" placeholder="Task Description" required />
+        <input type="date" id="dueDate" required />
+        <select id="category">
+          <option value="Work">Work</option>
+          <option value="Personal">Personal</option>
+          <option value="Other">Other</option>
+        </select>
+        <button type="submit">Add Task</button>
+      </form>
+
+      <select id="filterCategory">
+        <option value="All">All Categories</option>
+        <option value="Work">Work</option>
+        <option value="Personal">Personal</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <div class="progress-container">
+        <div id="progressBar"></div>
+      </div>
+
+      <ul id="taskList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
